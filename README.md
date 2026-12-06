@@ -1,9 +1,11 @@
 # testing-todoflow-mcp
 
-Repositori ini digunakan untuk mencoba alur pengerjaan issue di TodoFlow. Issue `TEST-1` menggunakan perubahan README sebagai contoh sederhana untuk ditinjau.
+Repositori ini digunakan untuk menguji alur kerja TodoFlow, mulai dari membuka issue hingga meninjau perubahan pada branch kerja.
 
-## Alur pengujian
+## Pengujian TEST-2
 
-1. Buka issue `TEST-1` di TodoFlow dan gunakan branch kerja yang tercantum di issue.
-2. Ubah isi `README.md`, lalu periksa hasilnya dengan `git diff -- README.md`.
-3. Biarkan perubahan di working tree. Orkestrator TodoFlow akan menangani commit dan transisi ke tahap review.
+Issue `TEST-2` menggunakan pembaruan README untuk menguji alur tersebut.
+
+1. Pastikan branch aktif sesuai dengan branch kerja pada issue.
+2. Periksa isi perubahan dengan `git diff -- README.md` dan cek spasi dengan `git diff --check`.
+3. Biarkan perubahan di working tree agar orkestrator TodoFlow dapat membuat commit dan meneruskan issue ke tahap review.
