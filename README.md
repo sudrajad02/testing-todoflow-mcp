@@ -2,10 +2,10 @@
 
 Repositori ini digunakan untuk menguji alur kerja TodoFlow, mulai dari membuka issue hingga meninjau perubahan pada branch kerja.
 
-## Pengujian TEST-2
+## Pengujian TEST-4
 
-Issue `TEST-2` menggunakan pembaruan README untuk menguji alur tersebut.
+Issue `TEST-4` memperbarui `README.md` secara langsung (in-place) pada branch aktif `main` untuk memverifikasi alur kerja TodoFlow MCP.
 
-1. Pastikan branch aktif sesuai dengan branch kerja pada issue.
-2. Periksa isi perubahan dengan `git diff -- README.md` dan cek spasi dengan `git diff --check`.
-3. Biarkan perubahan di working tree agar orkestrator TodoFlow dapat membuat commit dan meneruskan issue ke tahap review.
+1. Pastikan branch aktif adalah `main` dan tidak ada branch baru yang dibuat.
+2. Periksa perubahan dengan `git diff -- README.md` serta validasi whitespace dengan `git diff --check`.
+3. Biarkan file yang dimodifikasi tetap uncommitted di working tree untuk ditinjau dan di-commit secara manual oleh developer.
